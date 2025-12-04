@@ -30,7 +30,7 @@ class MusicNowPlaying extends StatelessWidget {
         backgroundColor: Colors.black,
         elevation: 0,
       ),
-      body: const Center(
+      body: Center(
         child: Card(
           elevation: 4,
           color: Color(0xFF1E1B1E), // warna card abu gelap seperti di gambar
